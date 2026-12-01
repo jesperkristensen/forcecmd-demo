@@ -325,6 +325,10 @@
         <name>CustomApplication</name>
     </types>
     <types>
+        <members>standard__ScaleTestApp</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
         <members>standard__Service</members>
         <name>CustomApplication</name>
     </types>
