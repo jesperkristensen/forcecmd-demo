@@ -27,6 +27,7 @@
     <enableDashboardFlexiTable>true</enableDashboardFlexiTable>
     <enableDashboardSubOrgEmailPref>false</enableDashboardSubOrgEmailPref>
     <enableDataCloudReportingPref>true</enableDataCloudReportingPref>
+    <enableDmoCreation>false</enableDmoCreation>
     <enableEmailReportsToPortalUsers>false</enableEmailReportsToPortalUsers>
     <enableExploreInTableau>false</enableExploreInTableau>
     <enableFirebirdEditor>false</enableFirebirdEditor>
@@ -70,6 +71,7 @@
     <enableS3OutputConnector>false</enableS3OutputConnector>
     <enableSFXJoinedReportsEnable>false</enableSFXJoinedReportsEnable>
     <enableSalesforceOutputConnector>false</enableSalesforceOutputConnector>
+    <enableSdmCreation>false</enableSdmCreation>
     <enableSecureImageSharing>false</enableSecureImageSharing>
     <enableShowHighContrastChart>false</enableShowHighContrastChart>
     <enableSnowflakeOutputConnector>false</enableSnowflakeOutputConnector>

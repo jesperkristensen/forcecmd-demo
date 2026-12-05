@@ -18,6 +18,7 @@
     <enhancedUserRoleListView>false</enhancedUserRoleListView>
     <groupSummaryUIEnhancement>true</groupSummaryUIEnhancement>
     <permsetsInFieldCreation>false</permsetsInFieldCreation>
+    <personalScopeAccessEnabled>false</personalScopeAccessEnabled>
     <psaExpirationUIEnabled>true</psaExpirationUIEnabled>
     <restrictedProfileCloning>false</restrictedProfileCloning>
     <userAccessPoliciesEnabled>false</userAccessPoliciesEnabled>

@@ -19,6 +19,7 @@
     <enableItSrvcsEmpSetup>false</enableItSrvcsEmpSetup>
     <enableItSrvcsEmployeeAgent>false</enableItSrvcsEmployeeAgent>
     <enableItSrvcsFulfillerAgent>false</enableItSrvcsFulfillerAgent>
+    <enableProActnSearchConfig>false</enableProActnSearchConfig>
     <enableProactivAsstForProbm>false</enableProactivAsstForProbm>
     <enableProactvAsstforItSrvcs>false</enableProactvAsstforItSrvcs>
     <enableProposSumForProbm>false</enableProposSumForProbm>

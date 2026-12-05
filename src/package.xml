@@ -749,6 +749,10 @@
         <name>CustomObject</name>
     </types>
     <types>
+        <members>DevopsManifest</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
         <members>DevopsPipeline</members>
         <name>CustomObject</name>
     </types>
@@ -2890,6 +2894,10 @@
     </types>
     <types>
         <members>*</members>
+        <name>PrivacyPolicyDefinition</name>
+    </types>
+    <types>
+        <members>*</members>
         <name>ProcessFlowMigration</name>
     </types>
     <types>
@@ -3590,6 +3598,10 @@
     </types>
     <types>
         <members>DevopsEnvironment</members>
+        <name>SharingRules</name>
+    </types>
+    <types>
+        <members>DevopsManifest</members>
         <name>SharingRules</name>
     </types>
     <types>

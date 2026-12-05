@@ -3410,6 +3410,10 @@
         <visibility>Hidden</visibility>
     </tabVisibilities>
     <tabVisibilities>
+        <tab>standard-DevopsManifest</tab>
+        <visibility>Hidden</visibility>
+    </tabVisibilities>
+    <tabVisibilities>
         <tab>standard-DevopsPipeline</tab>
         <visibility>DefaultOn</visibility>
     </tabVisibilities>
