@@ -3406,6 +3406,10 @@
     </types>
     <types>
         <members>*</members>
+        <name>ScopedAccess</name>
+    </types>
+    <types>
+        <members>*</members>
         <name>SearchCustomization</name>
     </types>
     <types>
@@ -4319,6 +4323,10 @@
     <types>
         <members>*</members>
         <name>UiFormatSpecificationSet</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>UiWidgetBundle</name>
     </types>
     <types>
         <members>*</members>
